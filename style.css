@@ -217,9 +217,9 @@ button:hover {
     transition: color .15s ease, transform .15s ease;
 }
 
-.rating-options input:checked ~ label,
+.rating-options input:checked~label,
 .rating-options label:hover,
-.rating-options label:hover ~ label {
+.rating-options label:hover~label {
     color: #d3a65c;
 }
 
@@ -227,7 +227,7 @@ button:hover {
     transform: scale(1.12);
 }
 
-.rating-options input:focus-visible + label {
+.rating-options input:focus-visible+label {
     outline: 2px solid #a75435;
     outline-offset: 3px;
 }

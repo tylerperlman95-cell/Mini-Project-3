@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Make a Reservation | Flavorful</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html#home">Home</a>
+        <a href="aboutus.html#about">About</a>
+        <a href="menu.html#menu">Menu</a>
+        <a href="contact.html#contact">Contact</a>
+        <a href="reservation.html#reservation">Make a Reservation</a>
+        <a href="review.html#reviews">Reviews</a>
+    </nav>
+
+    <section id="reservation">
+        <h2>Make a Reservation</h2>
+        <form>
+            <label for="guest-name">Name:</label>
+            <input id="guest-name" name="name" type="text" autocomplete="name" required>
+            <br><br>
+            <label for="reservation-date">Date:</label>
+            <input id="reservation-date" name="date" type="date" required>
+            <br><br>
+            <label for="reservation-time">Time:</label>
+            <input id="reservation-time" name="time" type="time" required>
+            <br><br>
+            <label for="party-size">How many people:</label>
+            <input id="party-size" name="party-size" type="number" min="1" required>
+            <br><br>
+            <button type="submit">Submit Reservation</button>
+        </form>
+    </section>
+    <footer class="site-footer">
+        <p> Explore the Flavorful Restaurant! Where every Bite Counts!</p>
+    </footer>
+</body>
+
+</html>

@@ -239,16 +239,20 @@ button:hover {
     font-weight: 700;
 }
 
+.review-form-card input[type="text"],
 .review-form-card textarea {
     display: block;
     width: 100%;
-    min-height: 8rem;
     padding: .8rem;
     border: 1px solid #c9b9a2;
     border-radius: .6rem;
     background: white;
     color: #302723;
     font: 1rem/1.5 Georgia, serif;
+}
+
+.review-form-card textarea {
+    min-height: 8rem;
     resize: vertical;
 }
 

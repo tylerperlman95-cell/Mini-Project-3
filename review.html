@@ -5,6 +5,7 @@
 <head>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -31,6 +32,8 @@
         <div class="review-form-card">
             <h3>Leave a Review</h3>
             <form id="review-form">
+                <label class="comment-label" for="reviewer-name">Your name</label>
+                <input id="reviewer-name" name="name" type="text" maxlength="80" autocomplete="name" required>
                 <fieldset class="rating-fieldset">
                     <legend>Your rating</legend>
                     <div class="rating-options">
